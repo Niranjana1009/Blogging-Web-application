@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Math&family=Pinyon+Script&display=swap');
+*{
+  /*font-family: "Pinyon Script", cursive;*/
+  font-family: "Libertinus Math", system-ui;
+}
+
+::webkit-scrollbar{
+  display:none;
+}
+@theme {
+  --color-primary:#8E44AD
+;
+}
+
+.custom-css
+ { font-size: 15px;  }
+
+.custom-css
+ p { margin-bottom: 16px; color: #292929; }
+
+.custom-css
+ h1 { font-size: 36px; font-weight: 700; color: #252525 !important; margin: 32px 0; }
+
+.custom-css
+ h2 { font-size: 22px; font-weight: 700; color: #252525 !important; margin: 24px 0; }
+
+.custom-css
+ h3 { font-size: 18px; font-weight: 600; color: #333333 !important; margin: 20px 0; }
+
+.custom-css
+ h4 { font-size: 16px; font-weight: 500; color: #444444 !important; margin: 16px 0; }
+
+.custom-css
+ h5 { font-size: 14px; font-weight: 400; color: #555555 !important; margin: 12px 0; }
+
+.custom-css
+ h6 { font-size: 12px; font-weight: 400; color: #666666 !important; margin: 8px 0; }
+
+.custom-css
+ strong { font-weight: 700; }
+
+.custom-css
+ ol { margin-left: 30px; list-style-type: decimal; }
+
+.custom-css
+ ul { margin-left: 30px; list-style-type: disc; }
+
+.custom-css
+ li { margin-bottom: 8px; }
+
+.custom-css
+ a { color: #007AFF }
